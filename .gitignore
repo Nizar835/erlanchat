@@ -1,0 +1,12 @@
+# Fichiers compiles Erlang
+*.beam
+
+# Dossiers de base de donnees Mnesia
+Mnesia.*/
+
+# Logs de crash
+erl_crash.dump
+
+# Fichiers systemes Windows/Mac
+.DS_Store
+Thumbs.db
